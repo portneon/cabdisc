@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+    /* 1. TYPOGRAPHY SYSTEM */
+    --font-display: "Syne", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+
+    /* 2. COLOR PALETTE ("Avant Garde" Light Mode) */
+    --color-signal-yellow: #EAB308;
+    --color-void: #FAF9F6;
+    /* Off-White "Void" */
+
+    /* 3. ANIMATION UTILITIES */
+    --animate-fade-in: fadeIn 0.5s ease-in-out;
+    --animate-ping-slow: ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+
+    @keyframes fadeIn {
+        0% {
+            opacity: 0;
+        }
+
+        100% {
+            opacity: 1;
+        }
+    }
+}
+
+/* GLOBAL RESET */
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        background-color: var(--color-void);
+        color: #050505;
+        /* Deep Black Text */
+    }
+
+    body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Utilities referenced in code */
+    .stroke-text {
+        -webkit-text-stroke: 1px rgba(0, 0, 0, 0.1);
+        /* Black stroke for light mode */
+    }
+}

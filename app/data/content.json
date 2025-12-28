@@ -1,0 +1,151 @@
+{
+    "designSystem": {
+        "content": {
+            "brandName": "CABDISC.",
+            "heroTitle": "MOVER",
+            "heroHeadline": "NOT JUST A RIDE.",
+            "heroHeadlineHighlight": "A RITUAL.",
+            "heroSub": "Forget the meter anxiety. Experience fixed-rate precision transport across The Netherlands.",
+            "contactPhone": "+31 6 1234 5678",
+            "footerBigText": "LET'S RIDE"
+        },
+        "themes": {
+            "dark": {
+                "--bg-main": "#050505",
+                "--bg-card": "#0a0a0a",
+                "--text-main": "#ffffff",
+                "--text-muted": "#525252",
+                "--border-main": "rgba(255,255,255,0.1)",
+                "--border-strong": "rgba(255,255,255,0.2)",
+                "--accent-color": "#EAB308",
+                "--accent-contrast": "#000000",
+                "--noise-blend": "overlay",
+                "--noise-opacity": "0.05"
+            },
+            "light": {
+                "--bg-main": "#F2F2F2",
+                "--bg-card": "#FFFFFF",
+                "--text-main": "#050505",
+                "--text-muted": "#9CA3AF",
+                "--border-main": "rgba(0,0,0,0.1)",
+                "--border-strong": "rgba(0,0,0,0.2)",
+                "--accent-color": "#EAB308",
+                "--accent-contrast": "#000000",
+                "--noise-blend": "multiply",
+                "--noise-opacity": "0.03"
+            }
+        }
+    },
+    "fleet": [
+        {
+            "id": "01",
+            "name": "MERCEDES E-CLASS",
+            "type": "EXECUTIVE",
+            "rate": "2.40",
+            "specs": [
+                "3 PAX",
+                "2 BAGS",
+                "WIFI",
+                "BLACK"
+            ],
+            "image": "https://images.unsplash.com/photo-1617788138017-80ad40651399?q=80&w=1000&auto=format&fit=crop"
+        },
+        {
+            "id": "02",
+            "name": "V-CLASS VAN",
+            "type": "GROUP/TOUR",
+            "rate": "3.10",
+            "specs": [
+                "7 PAX",
+                "8 BAGS",
+                "CONFERENCE",
+                "TINTED"
+            ],
+            "image": "https://images.pexels.com/photos/23230765/pexels-photo-23230765.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+        },
+        {
+            "id": "03",
+            "name": "TESLA MODEL S",
+            "type": "ZERO EMISSION",
+            "rate": "2.80",
+            "specs": [
+                "3 PAX",
+                "2 BAGS",
+                "SILENT",
+                "PANORAMIC"
+            ],
+            "image": "https://images.unsplash.com/photo-1619767886558-efdc259cde1a?q=80&w=1000&auto=format&fit=crop"
+        }
+    ],
+    "rates": {
+        "philosophy": {
+            "title": "TRANSPARENCY",
+            "subtitle": "PROTOCOL.",
+            "description": "Unlike competitor platforms, our algorithms do not surge based on rain or demand."
+        },
+        "policies": [
+            {
+                "title": "MUNICIPAL COMPLIANCE",
+                "description": "Verified standard operations."
+            },
+            {
+                "title": "WAITING POLICY",
+                "description": "Verified standard operations."
+            }
+        ],
+        "tariffs": [
+            {
+                "label": "START RATE",
+                "val": "€4.02"
+            },
+            {
+                "label": "PER KM",
+                "val": "€2.68"
+            },
+            {
+                "label": "PER MINUTE",
+                "val": "€0.44"
+            }
+        ]
+    },
+    "airport": {
+        "title": "FLIGHT CONNECTIONS",
+        "rates": [
+            {
+                "code": "AMS",
+                "name": "SCHIPHOL AIRPORT",
+                "time": "55 MIN",
+                "price": "€149.00"
+            },
+            {
+                "code": "EIN",
+                "name": "EINDHOVEN AIRPORT",
+                "time": "65 MIN",
+                "price": "€185.00"
+            },
+            {
+                "code": "DUS",
+                "name": "DÜSSELDORF INT.",
+                "time": "70 MIN",
+                "price": "€165.00"
+            },
+            {
+                "code": "RTM",
+                "name": "ROTTERDAM HAGUE",
+                "time": "75 MIN",
+                "price": "€175.00"
+            }
+        ]
+    },
+    "contact": {
+        "fields": [
+            "IDENTIFICATION",
+            "COORDINATES",
+            "TRANSMISSION"
+        ],
+        "hq": {
+            "address": "Kalverstraat 12\n7311 AA Apeldoorn",
+            "phone": "+31 6 1234 5678"
+        }
+    }
+}
